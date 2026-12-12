@@ -1,0 +1,24 @@
+train: train/images
+val: valid/images
+test: test/images
+nc: 12
+names:
+- Children Present
+- No Cars Allowed
+- No Entry
+- No Left Turn
+- No Parking
+- No Right Turn
+- No Stopping and No Parking
+- No U-Turn
+- Pedestrian Crossing
+- Residential Area Boundary
+- Roundabout
+- Speed limit
+roboflow:
+  workspace: traffic-sign-detection-ux0ya
+  project: tsr-orpca
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/traffic-sign-detection-ux0ya/tsr-orpca/dataset/3
+path: /home/kurokku/Documents/quantization/datasets/tsr-orpca-3

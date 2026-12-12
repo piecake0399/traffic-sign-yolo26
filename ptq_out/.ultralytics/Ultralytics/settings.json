@@ -1,0 +1,19 @@
+{
+  "settings_version": "0.0.8",
+  "datasets_dir": "/home/kurokku/Documents/quantization/datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "ca399fe50919167248e9a811e366b0f3a0222710dc03b3cb93fe2e19bde40f80",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "mlflow": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": false
+}

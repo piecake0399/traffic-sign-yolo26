@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+runs/
+qat_out/
+# Uncomment below to skip uploading dataset images:
+# train/
+# valid/
+# test/
