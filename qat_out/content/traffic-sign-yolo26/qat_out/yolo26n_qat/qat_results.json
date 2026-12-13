@@ -1,0 +1,19 @@
+{
+  "base_model": "/content/traffic-sign-yolo26/ptq_out/best.pt",
+  "data_yaml": "/content/traffic-sign-yolo26/data.yaml",
+  "qat_pt": "/content/traffic-sign-yolo26/qat_out/yolo26n_qat/weights/best.pt",
+  "qat_onnx": "/content/traffic-sign-yolo26/qat_out/yolo26n_qat/weights/best.onnx",
+  "qat_int8_onnx": {
+    "mAP50": 0.9936176432387861,
+    "mAP50_95": 0.774082114993958
+  },
+  "baseline_comparison": {
+    "fp32_map50": 0.989822040130684,
+    "fp32_map50_95": 0.7915816487652353,
+    "ptq_map50": 0.9883348329535151,
+    "ptq_map50_95": 0.7740533919990517,
+    "qat_vs_ptq_map50": 0.005282810285271,
+    "qat_vs_ptq_map50_95": 2.8722994906305033e-05,
+    "qat_vs_fp32_map50_95": -0.01749953377127733
+  }
+}
